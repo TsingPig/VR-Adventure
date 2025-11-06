@@ -1,5 +1,16 @@
 {
   "dependencies": {
+    "com.henrylab.vragent": {
+      "version": "https://github.com/TsingPig/VRAgent_Release.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.test-framework": "1.0.16",
+        "com.unity.settings-manager": "1.0.1",
+        "com.unity.xr.interaction.toolkit": "2.0.4"
+      },
+      "hash": "79a86fffa72adec3d7df6aa293c86502eb98aa97"
+    },
     "com.henrylab.vrexplorer": {
       "version": "https://github.com/TsingPig/VRExplorer_Release.git",
       "depth": 0,
@@ -9,7 +20,7 @@
         "com.unity.settings-manager": "1.0.1",
         "com.unity.xr.interaction.toolkit": "2.0.4"
       },
-      "hash": "4978ac8f08580a2b2d3bd2cd2a7c53fc5a8ef79a"
+      "hash": "a3e2955a5070f17029ae184e0a6d60421bdf8a4b"
     },
     "com.siccity.gltfutility": {
       "version": "https://github.com/siccity/gltfutility.git",
@@ -132,6 +143,16 @@
         "com.unity.ext.nunit": "1.0.6",
         "com.unity.modules.imgui": "1.0.0",
         "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "url": "https://packages.unity.cn"
+    },
+    "com.unity.testtools.codecoverage": {
+      "version": "1.2.7",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.test-framework": "1.0.16",
+        "com.unity.settings-manager": "1.0.1"
       },
       "url": "https://packages.unity.cn"
     },

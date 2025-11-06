@@ -1,0 +1,263 @@
+{
+  "taskUnits": [
+    {
+      "actionUnits": [
+        {
+          "type": "Trigger",
+          "source_object_name": "low_poly_cartoon_basketball_ball_free",
+          "triggerring_time": 1.0,
+          "source_object_fileID": 2059517542,
+          "condition": "MonoBehaviour_1 (id: 2059517544) is the Ballcanone script attached to GameObject fileID 1184240944. It relies on Unity physics to invoke OnCollisionStay(Collision) to set ball.GetComponent<Rigidbody>().velocity = SpawnPoint.position * 2. To achieve coverage, ensure: (1) the 'ball' (fileID 1184240944) has a Rigidbody, (2) it is in continuous collision contact during the test (e.g., with Collider fileID 1288068227 assigned to speedRange or another collider), and (3) SpawnPoint is Transform fileID 2059517543. MonoBehaviour_0 (id: 1184240946, guid: 0ad34abafad169848a38072baa96cdb2) is XRGrabInteractable; all its Interactable Events (m_Calls) are empty, so there are no scene-configured UnityEvents to trigger. No additional public parameterless methods are exposed by Ballcanone to call directly (Update is auto-invoked by Unity and should not be manually triggered).",
+          "triggerring_events": []
+        },
+        {
+          "type": "Trigger",
+          "source_object_name": "Colider",
+          "triggerring_time": 0.5,
+          "source_object_fileID": 633987594,
+          "condition": "MonoBehaviour_0 (id: 633987600) on GameObject 'Colider' (fileID 633987594) is the scene meta settings for script ButtonVR (guid: 4f6c6e01a27d717458568e9242c9b3bf). Its UnityEvents are: onPress (no m_Calls) and onRelease with one PersistentCall targeting MonoBehaviour_1 (id: 2059517544) Ballcanone on 'low_poly_cartoon_basketball_ball_free' PrefabInstance (fileID: 2059517542), method 'BallThrow' (no parameters). XRGrabInteractable on the basketball (MonoBehaviour_0 id: 1184240946, guid: 0ad34abafad169848a38072baa96cdb2) has all m_Calls empty so no scene-configured UnityEvents to invoke. Physics-driven methods (OnTriggerEnter/Exit in ButtonVR and OnCollisionStay in Ballcanone) are auto-invoked by Unity; here we manually trigger public, parameterless methods to cover scene UnityEvents. Note: 'BallThrow' is referenced by scene meta but not present in the provided Ballcanone source; please confirm or provide the correct method.",
+          "triggerring_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 633987600,
+                  "method_name": "SpawnSphere",
+                  "parameter_fileID": []
+                },
+                {
+                  "script_fileID": 2059517544,
+                  "method_name": "BallThrow",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actionUnits": [
+        {
+          "type": "Trigger",
+          "source_object_name": "Colider",
+          "triggerring_time": 0.5,
+          "source_object_fileID": 854905462,
+          "condition": "MonoBehaviour id 854905464 (ButtonVR, guid 4f6c6e01a27d717458568e9242c9b3bf) is attached to GameObject 'Colider' (fileID 854905462). Scene meta shows onRelease.m_PersistentCalls.m_Calls invokes ButtonVR.SpawnSphere (public, no params). BoxCollider (id 854905466) isTrigger=1; onRelease is normally invoked via OnTriggerExit by the same presser object. We manually trigger SpawnSphere to ensure the UnityEvent m_Calls is executed.",
+          "triggerring_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 854905464,
+                  "method_name": "SpawnSphere",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ],
+          "triggerred_events": []
+        },
+        {
+          "type": "Trigger",
+          "source_object_name": "Colider",
+          "triggerring_time": 0.5,
+          "source_object_fileID": 854905462,
+          "condition": "MonoBehaviour id 854905464 is ButtonVR (guid 4f6c6e01a27d717458568e9242c9b3bf) attached to GameObject 'Colider' (fileID 854905462). Scene meta shows onRelease.m_PersistentCalls.m_Calls invokes ButtonVR.SpawnSphere (public, no params). XRGrabInteractable on 'Bowling_Kugel' (MonoBehaviour id 65284394) has all UnityEvent m_Calls empty, so no interactable events to trigger there.",
+          "triggerring_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 854905464,
+                  "method_name": "SpawnSphere",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ],
+          "triggerred_events": []
+        }
+      ]
+    },
+    {
+      "actionUnits": [
+        {
+          "type": "Transform",
+          "source_object_name": "Portal",
+          "source_object_fileID": 1560390391,
+          "delta_position": {
+            "x": 0.0,
+            "y": -10.0,
+            "z": 0.0
+          },
+          "target_rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "target_scale": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "triggerring_events": [],
+          "triggerred_events": [],
+          "triggerring_time": 1.0
+        },
+        {
+          "type": "Transform",
+          "source_object_name": "Portal",
+          "source_object_fileID": 1560390391,
+          "delta_position": {
+            "x": -33.866,
+            "y": 83.334,
+            "z": -365.75035
+          },
+          "target_rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "target_scale": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "triggerring_events": [],
+          "triggerred_events": [],
+          "triggerring_time": 1.0
+        }
+      ]
+    },
+    {
+      "actionUnits": [
+        {
+          "type": "Trigger",
+          "source_object_name": "treffer",
+          "triggerring_time": 1.0,
+          "source_object_fileID": 1207409700,
+          "condition": "MonoBehaviour (fileID 1207409706, script GUID 9116b0fa0426644af8bfc33194bb501d, class Basketball_treffer) is attached to GameObject 'treffer' (fileID 1207409700). It references SphereCollider (fileID 1207409708, isTrigger=1, radius=0.2, center=(0,0,0)) and AudioSource (fileID 1207409707) via fields 'sphere' and 'music'. There are no UnityEvent m_Calls configured for this component. To cover OnTriggerExit(Collider other), a different GameObject with a Collider and a Rigidbody must enter and then exit this SphereCollider’s volume at world position (-3.953, 0.597, 0.664). Expected behavior: Basketball_treffer.OnTriggerExit -> music.Play() on AudioSource (1207409707).",
+          "triggerring_events": []
+        }
+      ]
+    },
+    {
+      "actionUnits": [
+        {
+          "type": "Trigger",
+          "source_object_name": "LeftHand Controller",
+          "triggerring_time": 1.5,
+          "source_object_fileID": 2108288995,
+          "condition": "Manually toggle input for LeftHand Controller via InputActionManager (MonoBehaviour id 2108288997, script guid 017c5e3933235514c9520e1dace2a4b2). This enables/disables the referenced InputActionAsset (guid c348712bda248c246b8c49b3db54643f) used by ActionBasedController mappings.",
+          "triggerring_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 2108288997,
+                  "method_name": "DisableInput",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ],
+          "triggerred_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 2108288997,
+                  "method_name": "EnableInput",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Trigger",
+          "source_object_name": "Unknown",
+          "triggerring_time": 1.0,
+          "source_object_fileID": 969610083,
+          "condition": "Toggle InputActionManager on LeftHand Controller to drive Hand_Handler Update. Hand_Handler (MonoBehaviour id 969610087, script guid 54ed2d0ecd87a4f1099bab326deaf3cb) reads ActionBasedController.selectAction (MonoBehaviour id 2108289001, script guid caff514de9b15ad48ab85dcff5508221). Toggling InputActionManager (MonoBehaviour id 2108288997, script guid 017c5e3933235514c9520e1dace2a4b2) affects InputActionAsset (guid c348712bda248c246b8c49b3db54643f), causing selectAction value to go to 0 when disabled and resume when enabled, exercising Animator (fileID 969610086) Grip parameter updates.",
+          "triggerring_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 2108288997,
+                  "method_name": "DisableInput",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ],
+          "triggerred_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 2108288997,
+                  "method_name": "EnableInput",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Trigger",
+          "source_object_name": "RightHand Controller",
+          "triggerring_time": 1.0,
+          "source_object_fileID": 1610567747,
+          "condition": "Manually toggle InputActionManager on RightHand Controller to exercise input enable/disable paths. MonoBehaviour_0 (id 1610567749) is InputActionManager (script guid 017c5e3933235514c9520e1dace2a4b2) configured with InputActionAsset guid c348712bda248c246b8c49b3db54643f. ActionBasedController MonoBehaviour_1 (id 1610567753, guid caff514de9b15ad48ab85dcff5508221) and XRDirectInteractor MonoBehaviour_2 (id 1610567754, guid 4253f32900bcc4d499d675566142ded0) depend on that asset; Interactable events (m_Calls) are empty, so only input toggling is required.",
+          "triggerring_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 1610567749,
+                  "method_name": "DisableInput",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ],
+          "triggerred_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 1610567749,
+                  "method_name": "EnableInput",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Trigger",
+          "source_object_name": "Unknown",
+          "triggerring_time": 1.0,
+          "source_object_fileID": 1562069058,
+          "condition": "Drive Hand_Handler (MonoBehaviour id 1562069062, script guid 54ed2d0ecd87a4f1099bab326deaf3cb) on the RightHand model by toggling the RightHand Controller's InputActionManager. Hand_Handler reads ActionBasedController.selectAction from RightHand Controller (MonoBehaviour id 1610567753, script guid caff514de9b15ad48ab85dcff5508221) and animates the Grip parameter on Animator (fileID 1562069061). Toggling InputActionManager (MonoBehaviour id 1610567749, script guid 017c5e3933235514c9520e1dace2a4b2) affects InputActionAsset guid c348712bda248c246b8c49b3db54643f, causing selectAction values to drop to 0 when disabled and resume when enabled, exercising Hand_Handler.Update and Animator.SetFloat paths.",
+          "triggerring_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 1610567749,
+                  "method_name": "DisableInput",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ],
+          "triggerred_events": [
+            {
+              "methodCallUnits": [
+                {
+                  "script_fileID": 1610567749,
+                  "method_name": "EnableInput",
+                  "parameter_fileID": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
